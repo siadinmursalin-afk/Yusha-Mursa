@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | Nasafa Khandoker Yusha</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px 20px;
+            background-color: #f1f1f1;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Profile Header */
+        .profile-header {
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 23px 15px 37px;
+        }
+
+        .profile-img {
+            display: block;
+            width: 290px;
+            height: 290px;
+            object-fit: cover;
+            margin: 0 auto 15px;
+        }
+
+        .profile-header h1 {
+            font-size: 36px;
+            font-weight: normal;
+            margin: 10px 0 20px;
+        }
+
+        /* Navbar */
+        .profile-navbar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .profile-navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 22px;
+        }
+
+        .profile-navbar a:hover {
+            color: #ccc;
+        }
+
+        /* Gallery Section */
+        .gallery-title {
+            text-align: center;
+            font-size: 56px;
+            font-weight: normal;
+            color: #333;
+            margin: 0 0 12px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 28px;
+            max-width: 1650px;
+            margin: 0 auto;
+            padding: 0 20px 30px;
+        }
+
+        .gallery-item {
+            background-color: white;
+            padding: 14px;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .gallery-item img {
+            display: block;
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item img:hover {
+            transform: scale(1.03);
+        }
+
+        /* Tablet */
+        @media (max-width: 992px) {
+            .gallery {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 18px;
+            }
+
+            .gallery-title {
+                font-size: 44px;
+            }
+
+            .gallery-item img {
+                height: 240px;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .profile-header {
+                padding: 20px 10px 25px;
+            }
+
+            .profile-img {
+                width: 200px;
+                height: 220px;
+            }
+
+            .profile-header h1 {
+                font-size: 25px;
+            }
+
+            .profile-navbar {
+                gap: 15px;
+            }
+
+            .profile-navbar a {
+                font-size: 16px;
+            }
+
+            .gallery-title {
+                font-size: 35px;
+                margin-bottom: 15px;
+            }
+
+            .gallery {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px;
+                padding: 0 0 20px;
+            }
+
+            .gallery-item {
+                padding: 7px;
+                border-radius: 9px;
+            }
+
+            .gallery-item img {
+                height: 180px;
+                border-radius: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header and Navbar -->
+    <header class="profile-header">
+
+        <img src="17.jpg"
+             alt="Nasafa Khandoker Yusha"
+             class="profile-img">
+
+        <h1>Mahu🌹</h1>
+
+        <nav class="profile-navbar">
+            <a href="index.html">Home</a>
+            <a href="Aboutme.html">Letter</a>
+            <a href="Gallery.html">Gallery</a>
+           
+        </nav>
+
+    </header>
+
+    <!-- Gallery -->
+   
+<main>
+    <h2 class="gallery-title">Our Photos</h2>
+
+    <div class="gallery">
+        <!-- Photos 1–46 -->
+        <div class="gallery-item"><img src="./1.jpg" alt="Photo 1" loading="lazy"></div>
+        <div class="gallery-item"><img src="2.jpg" alt="Photo 2" loading="lazy"></div>
+        <div class="gallery-item"><img src="3.jpg" alt="Photo 3" loading="lazy"></div>
+        <div class="gallery-item"><img src="4.jpg" alt="Photo 4" loading="lazy"></div>
+        <div class="gallery-item"><img src="5.jpg" alt="Photo 5" loading="lazy"></div>
+        <div class="gallery-item"><img src="6.jpg" alt="Photo 6" loading="lazy"></div>
+        <div class="gallery-item"><img src="7.jpg" alt="Photo 7" loading="lazy"></div>
+        <div class="gallery-item"><img src="8.jpg" alt="Photo 8" loading="lazy"></div>
+        <div class="gallery-item"><img src="9.jpg" alt="Photo 9" loading="lazy"></div>
+        <div class="gallery-item"><img src="10.jpg" alt="Photo 10" loading="lazy"></div>
+        <div class="gallery-item"><img src="11.jpg" alt="Photo 11" loading="lazy"></div>
+        <div class="gallery-item"><img src="12.jpg" alt="Photo 12" loading="lazy"></div>
+        <div class="gallery-item"><img src="13.jpg" alt="Photo 13" loading="lazy"></div>
+        <div class="gallery-item"><img src="14.jpg" alt="Photo 14" loading="lazy"></div>
+        <div class="gallery-item"><img src="15.jpg" alt="Photo 15" loading="lazy"></div>
+        <div class="gallery-item"><img src="16.jpg" alt="Photo 16" loading="lazy"></div>
+        <div class="gallery-item"><img src="17.jpg" alt="Photo 17" loading="lazy"></div>
+        <div class="gallery-item"><img src="18.jpg" alt="Photo 18" loading="lazy"></div>
+        <div class="gallery-item"><img src="19.jpg" alt="Photo 19" loading="lazy"></div>
+        <div class="gallery-item"><img src="20.jpg" alt="Photo 20" loading="lazy"></div>
+        <div class="gallery-item"><img src="21.jpg" alt="Photo 21" loading="lazy"></div>
+        <div class="gallery-item"><img src="22.jpg" alt="Photo 22" loading="lazy"></div>
+        <div class="gallery-item"><img src="23.jpg" alt="Photo 23" loading="lazy"></div>
+        <div class="gallery-item"><img src="24.jpg" alt="Photo 24" loading="lazy"></div>
+        <div class="gallery-item"><img src="25.jpg" alt="Photo 25" loading="lazy"></div>
+        <div class="gallery-item"><img src="26.jpg" alt="Photo 26" loading="lazy"></div>
+        <div class="gallery-item"><img src="27.jpg" alt="Photo 27" loading="lazy"></div>
+        <div class="gallery-item"><img src="28.jpg" alt="Photo 28" loading="lazy"></div>
+        <div class="gallery-item"><img src="29.jpg" alt="Photo 29" loading="lazy"></div>
+        <div class="gallery-item"><img src="30.jpg" alt="Photo 30" loading="lazy"></div>
+        <div class="gallery-item"><img src="31.jpg" alt="Photo 31" loading="lazy"></div>
+        <div class="gallery-item"><img src="32.jpg" alt="Photo 32" loading="lazy"></div>
+        <div class="gallery-item"><img src="33.jpg" alt="Photo 33" loading="lazy"></div>
+        <div class="gallery-item"><img src="34.jpg" alt="Photo 34" loading="lazy"></div>
+        <div class="gallery-item"><img src="35.jpg" alt="Photo 35" loading="lazy"></div>
+        <div class="gallery-item"><img src="36.jpg" alt="Photo 36" loading="lazy"></div>
+        <div class="gallery-item"><img src="37.jpg" alt="Photo 37" loading="lazy"></div>
+        <div class="gallery-item"><img src="38.jpg" alt="Photo 38" loading="lazy"></div>
+        <div class="gallery-item"><img src="39.jpg" alt="Photo 39" loading="lazy"></div>
+        <div class="gallery-item"><img src="40.jpg" alt="Photo 40" loading="lazy"></div>
+        <div class="gallery-item"><img src="41.jpg" alt="Photo 41" loading="lazy"></div>
+        <div class="gallery-item"><img src="42.jpg" alt="Photo 42" loading="lazy"></div>
+        <div class="gallery-item"><img src="43.jpg" alt="Photo 43" loading="lazy"></div>
+        <div class="gallery-item"><img src="44.jpg" alt="Photo 44" loading="lazy"></div>
+        <div class="gallery-item"><img src="45.jpg" alt="Photo 45" loading="lazy"></div>
+        <div class="gallery-item"><img src="46.jpg" alt="Photo 46" loading="lazy"></div>
+     
+
+        <!-- Photos 48–68 -->
+        <div class="gallery-item"><img src="48.jpg" alt="Photo 48" loading="lazy"></div>
+        <div class="gallery-item"><img src="49.jpg" alt="Photo 49" loading="lazy"></div>
+        <div class="gallery-item"><img src="50.jpg" alt="Photo 50" loading="lazy"></div>
+        <div class="gallery-item"><img src="51.jpg" alt="Photo 51" loading="lazy"></div>
+        <div class="gallery-item"><img src="52.jpg" alt="Photo 52" loading="lazy"></div>
+        
+        <div class="gallery-item"><img src="54.jpg" alt="Photo 54" loading="lazy"></div>
+        <div class="gallery-item"><img src="55.jpg" alt="Photo 55" loading="lazy"></div>
+        <div class="gallery-item"><img src="56.jpg" alt="Photo 56" loading="lazy"></div>
+        <div class="gallery-item"><img src="57.jpg" alt="Photo 57" loading="lazy"></div>
+        <div class="gallery-item"><img src="58.jpg" alt="Photo 58" loading="lazy"></div>
+        <div class="gallery-item"><img src="59.jpg" alt="Photo 59" loading="lazy"></div>
+        <div class="gallery-item"><img src="60.jpg" alt="Photo 60" loading="lazy"></div>
+        <div class="gallery-item"><img src="61.jpg" alt="Photo 61" loading="lazy"></div>
+        <div class="gallery-item"><img src="62.jpg" alt="Photo 62" loading="lazy"></div>
+        
+        
+    </div>
+</main>
+
+<script src="bootstrap.bundle.js"></script>
+</body>
+</html>
